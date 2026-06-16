@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Levels.unity
+    guid: 6990a1dfff35ec849a2e62886093b98b
+  - enabled: 1
+    path: Assets/Scenes/Scene 1.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Scene 2.unity
+    guid: 94e06842df8abc44ea9787004e7c2cb7
+  - enabled: 1
+    path: Assets/Scenes/Scene 3.unity
+    guid: ea1090d943dba7c4c954f4c4e859f495
+  - enabled: 1
+    path: Assets/Scenes/Scene 4.unity
+    guid: 67e806b283e134148ba502da8f952aea
+  - enabled: 1
+    path: Assets/Scenes/Scene 5.unity
+    guid: 8fbfe4b1df76e6c479d7de0c27bd6c23
+  - enabled: 1
+    path: Assets/Scenes/Scene 6.unity
+    guid: 3cc8701851e12954d8ab030f64f6c10f
+  - enabled: 1
+    path: Assets/Scenes/Scene 7.unity
+    guid: 57570ceba333f8444ae38ff40a2356af
+  - enabled: 1
+    path: Assets/Scenes/Scene 8.unity
+    guid: 13bdf1caf5ee6f04097cd12d202e11d1
+  - enabled: 1
+    path: Assets/Scenes/Scene 9.unity
+    guid: 4fc3addc3c2928549b505cbc4ffa2898
+  - enabled: 1
+    path: Assets/Scenes/Scene 10.unity
+    guid: 1b57809cb4bfb964d8e3bb8ade7b6b30
+  - enabled: 1
+    path: Assets/Scenes/Scene 11.unity
+    guid: 2960915ae270d7f40946d9bd8ab9c7ef
+  - enabled: 1
+    path: Assets/Scenes/Scene 12.unity
+    guid: f24a2bcc4871bc1458b3e660044f18e0
+  - enabled: 1
+    path: Assets/Scenes/Scene 13.unity
+    guid: 2e835fd4f2d23da4fb988574a581bb9b
+  - enabled: 1
+    path: Assets/Scenes/Scene 14.unity
+    guid: 4b5e4ca2b8a41ae4e9029922d061aed1
+  - enabled: 1
+    path: Assets/Scenes/Scene 15.unity
+    guid: a61f0ffc378e1ad46924066a72175b2f
+  - enabled: 1
+    path: Assets/Scenes/Scene 16.unity
+    guid: eeba41c6b0a9a4d4cb33e7bec4e00968
+  - enabled: 1
+    path: Assets/Scenes/Scene 17.unity
+    guid: ddb2ebfebc7ee40479010c02b1f609ef
+  - enabled: 1
+    path: Assets/Scenes/Scene 18.unity
+    guid: 53aa0066968b50d4e95a0605413e5b86
+  - enabled: 1
+    path: Assets/Scenes/Scene 19.unity
+    guid: 74ddbf4427c4af843a5b1bf735da7182
+  - enabled: 1
+    path: Assets/Scenes/Scene 20.unity
+    guid: 5f8b8e5a7086e104eabe242e7840bbca
+  - enabled: 1
+    path: Assets/Scenes/Scene 21.unity
+    guid: 2e54eacd115f20a49a3398e9db645319
+  - enabled: 1
+    path: Assets/Scenes/Scene 22.unity
+    guid: ef543b85e3f67d74488f9a5e20fa6e47
+  - enabled: 1
+    path: Assets/Scenes/Scene 23.unity
+    guid: 76caef64e352f344f80eb789a9c92dd8
+  - enabled: 1
+    path: Assets/Scenes/Scene 24.unity
+    guid: 9deb0756fe0148f4486d49802a812ea6
+  - enabled: 1
+    path: Assets/Scenes/Scene 25.unity
+    guid: c54d1e202bfd2ad4382cdd64a0661394
+  - enabled: 1
+    path: Assets/Scenes/Scene 26.unity
+    guid: ba7d5326a72d9324fbf4624a0d005364
+  - enabled: 1
+    path: Assets/Scenes/Scene 27.unity
+    guid: cc1da04db0981db438b3a0f7e12a3995
+  - enabled: 1
+    path: Assets/Scenes/Scene 28.unity
+    guid: 415d140e9305ab74eb6d9ad75186830c
+  - enabled: 1
+    path: Assets/Scenes/Scene 29.unity
+    guid: 2ea78df39bbf48e4cae0b316a08c1619
+  - enabled: 1
+    path: Assets/Scenes/Scene 30.unity
+    guid: e388ceed394c84d45840a6c9edd231f2
+  - enabled: 1
+    path: Assets/Scenes/Scene 31.unity
+    guid: 462d8ba5200fb744bb3be956f8ba4542
+  - enabled: 1
+    path: Assets/Scenes/Scene 32.unity
+    guid: 78545ede05967b14a879a0e7b6c01d3c
+  - enabled: 1
+    path: Assets/Scenes/Scene 33.unity
+    guid: def3a06063322c94bb41792db059e47d
+  - enabled: 1
+    path: Assets/Scenes/Scene 34.unity
+    guid: e97ec4b96fb701b4b88a2343bf8d3af2
+  - enabled: 1
+    path: Assets/Scenes/Scene 35.unity
+    guid: 0fac88f8dcf4dde439fcfb07cfb693a5
+  - enabled: 1
+    path: Assets/Scenes/Scene 36.unity
+    guid: 2ed2b2d597ca6394dae9ebb5ed9b55ae
+  - enabled: 1
+    path: Assets/Scenes/Scene 37.unity
+    guid: 2b79ad5f82382e64994955ac6a10ff9f
+  - enabled: 1
+    path: Assets/Scenes/Scene 38.unity
+    guid: 4f2309085d5df2f479c87d03da913686
+  - enabled: 1
+    path: Assets/Scenes/Scene 39.unity
+    guid: e94687d9e90c98d4694d3f134a14211d
+  - enabled: 1
+    path: Assets/Scenes/Scene 40.unity
+    guid: 907fe769bb34af249b85021bceb2933f
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
